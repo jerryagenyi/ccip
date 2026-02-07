@@ -1,14 +1,25 @@
 installation:
-  version: 6.0.0-alpha.20
-  installDate: 2025-12-25T14:02:33.702Z
-  lastUpdated: 2025-12-25T14:02:33.702Z
+  version: 6.0.0-alpha.23
+  installDate: 2026-02-07T14:07:40.884Z
+  lastUpdated: 2026-02-07T14:07:40.884Z
 modules:
   - core
-  - bmm
 ides:
   - claude-code
+  - codex
   - cursor
-  - auggie
-  - gemini
   - github-copilot
   - antigravity
+  - opencode
+  - windsurf
+  - rovo-dev
+  - auggie
+  - cline
+  - crush
+  - gemini
+  - iflow
+  - kilo
+  - kiro-cli
+  - qwen
+  - roo
+  - trae
