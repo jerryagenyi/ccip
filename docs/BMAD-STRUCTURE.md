@@ -91,13 +91,15 @@ CCIP uses BMAD Method's specialized agents:
 - **BMad Master** (`@bmad/bmm/agents/bmad-master`) - Overall methodology coordination
 
 ## Status Tracking
-- `bmm-workflow-status.yaml` - Tracks progress through BMAD Method phases
-- `sprint-artifacts/sprint-status.yaml` - Current sprint status
+- `_bmad-output/planning-artifacts/bmm-workflow-status.yaml` - Tracks progress through BMAD Method phases
+- `_bmad-output/implementation-artifacts/sprint-status.yaml` - Current sprint status
 
 ## BMAD Method Resources
 
 - **Official Repository**: [github.com/bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
-- **Documentation**: Available in `.cursor/rules/bmad/` directory
+- **Documentation**:
+  - Source module docs: `_bmad/bmm/docs/`
+  - Cursor commands: `.cursor/commands/bmad/`
 - **Workflows**: 50+ workflows covering all development scenarios
-- **Version**: Using BMAD Method v6 (alpha) with scale-adaptive intelligence
+- **Version**: Using BMAD Method `6.0.0-alpha.23`
 
