@@ -4,13 +4,14 @@ globs:
 alwaysApply: true
 ---
 
-# BMAD Method - Cursor Rules Index
+# BMAD Method - Cursor Rules Index (v6.0.0-Beta.7)
 
 This is the master index for all BMAD agents, tasks, tools, and workflows available in your project.
 
 ## Installation Complete!
 
 BMAD rules have been installed to: `.cursor/rules/bmad/`
+BMAD commands have been installed to: `.cursor/commands/`
 
 **Note:** BMAD does not modify your `.cursorrules` file. You manage that separately.
 
@@ -22,6 +23,7 @@ BMAD rules have been installed to: `.cursor/rules/bmad/`
 - Reference specific workflows: @bmad/{module}/workflows/{workflow-name}
 - Reference entire modules: @bmad/{module}
 - Reference this index: @bmad/index
+- Use Cursor commands via the command palette (prefix: bmad-)
 
 ## Available Modules
 
@@ -33,62 +35,67 @@ BMAD rules have been installed to: `.cursor/rules/bmad/`
 **Tasks:**
 - @bmad/core/tasks/advanced-elicitation - advanced-elicitation
 - @bmad/core/tasks/index-docs - index-docs
-
-**Tools:**
-- @bmad/core/tools/shard-doc - shard-doc
+- @bmad/core/tasks/review-adversarial-general - adversarial review (general)
+- @bmad/core/tasks/editorial-review-prose - editorial review (prose)
+- @bmad/core/tasks/editorial-review-structure - editorial review (structure)
+- @bmad/core/tasks/help - help (get unstuck)
+- @bmad/core/tasks/shard-doc - shard document
+- @bmad/core/tasks/validate-workflow - validate workflow output
 
 **Workflows:**
-- @bmad/core/workflows/brainstorming-session - brainstorming-session
-- @bmad/core/workflows/party-mode - party-mode
 - @bmad/core/workflows/brainstorming - brainstorming
+- @bmad/core/workflows/party-mode - party-mode
 
 ### BMM
 
 **Agents:**
-- @bmad/bmm/agents/analyst - analyst
-- @bmad/bmm/agents/architect - architect
-- @bmad/bmm/agents/dev - dev
-- @bmad/bmm/agents/pm - pm
-- @bmad/bmm/agents/quick-flow-solo-dev - quick-flow-solo-dev
-- @bmad/bmm/agents/sm - sm
-- @bmad/bmm/agents/tea - tea
-- @bmad/bmm/agents/tech-writer - tech-writer
-- @bmad/bmm/agents/ux-designer - ux-designer
+- @bmad/bmm/agents/analyst - analyst (Mary)
+- @bmad/bmm/agents/architect - architect (Winston)
+- @bmad/bmm/agents/dev - dev (Amelia)
+- @bmad/bmm/agents/pm - pm (John)
+- @bmad/bmm/agents/qa - qa (Quinn) - NEW in Beta
+- @bmad/bmm/agents/quick-flow-solo-dev - quick-flow-solo-dev (Barry)
+- @bmad/bmm/agents/sm - sm (Bob)
+- @bmad/bmm/agents/tea - tea (Murat) - Master Test Architect
+- @bmad/bmm/agents/tech-writer - tech-writer (Paige)
+- @bmad/bmm/agents/ux-designer - ux-designer (Sally)
 
 **Workflows:**
+
+*Phase 1 - Analysis:*
 - @bmad/bmm/workflows/create-product-brief - create-product-brief
-- @bmad/bmm/workflows/research - research
-- @bmad/bmm/workflows/create-ux-design - create-ux-design
-- @bmad/bmm/workflows/create-prd - create-prd
-- @bmad/bmm/workflows/create-architecture - create-architecture
-- @bmad/bmm/workflows/create-epics-stories - create-epics-stories
-- @bmad/bmm/workflows/check-implementation-readiness - check-implementation-readiness
-- @bmad/bmm/workflows/code-review - code-review
-- @bmad/bmm/workflows/correct-course - correct-course
-- @bmad/bmm/workflows/create-story - create-story
-- @bmad/bmm/workflows/dev-story - dev-story
+- @bmad/bmm/workflows/domain-research - domain research
+- @bmad/bmm/workflows/market-research - market research
+- @bmad/bmm/workflows/technical-research - technical research
+
+*Phase 2 - Planning:*
+- @bmad/bmm/workflows/create-prd - create PRD
+- @bmad/bmm/workflows/edit-prd - edit PRD
+- @bmad/bmm/workflows/validate-prd - validate PRD
+- @bmad/bmm/workflows/create-ux-design - create UX design
+
+*Phase 3 - Solutioning:*
+- @bmad/bmm/workflows/create-architecture - create architecture
+- @bmad/bmm/workflows/create-epics-and-stories - create epics and stories
+- @bmad/bmm/workflows/check-implementation-readiness - check implementation readiness
+
+*Phase 4 - Implementation:*
+- @bmad/bmm/workflows/code-review - code review
+- @bmad/bmm/workflows/correct-course - correct course
+- @bmad/bmm/workflows/create-story - create story
+- @bmad/bmm/workflows/dev-story - dev story
 - @bmad/bmm/workflows/retrospective - retrospective
-- @bmad/bmm/workflows/sprint-planning - sprint-planning
-- @bmad/bmm/workflows/sprint-status - sprint-status
-- @bmad/bmm/workflows/create-tech-spec - create-tech-spec
-- @bmad/bmm/workflows/quick-dev - quick-dev
-- @bmad/bmm/workflows/create-excalidraw-dataflow - create-excalidraw-dataflow
-- @bmad/bmm/workflows/create-excalidraw-diagram - create-excalidraw-diagram
-- @bmad/bmm/workflows/create-excalidraw-flowchart - create-excalidraw-flowchart
-- @bmad/bmm/workflows/create-excalidraw-wireframe - create-excalidraw-wireframe
-- @bmad/bmm/workflows/document-project - document-project
-- @bmad/bmm/workflows/generate-project-context - generate-project-context
-- @bmad/bmm/workflows/testarch-atdd - testarch-atdd
-- @bmad/bmm/workflows/testarch-automate - testarch-automate
-- @bmad/bmm/workflows/testarch-ci - testarch-ci
-- @bmad/bmm/workflows/testarch-framework - testarch-framework
-- @bmad/bmm/workflows/testarch-nfr - testarch-nfr
-- @bmad/bmm/workflows/testarch-test-design - testarch-test-design
-- @bmad/bmm/workflows/testarch-test-review - testarch-test-review
-- @bmad/bmm/workflows/testarch-trace - testarch-trace
-- @bmad/bmm/workflows/workflow-init - workflow-init
-- @bmad/bmm/workflows/workflow-status - workflow-status
-- @bmad/bmm/workflows/create-epics-and-stories - create-epics-and-stories
+- @bmad/bmm/workflows/sprint-planning - sprint planning
+- @bmad/bmm/workflows/sprint-status - sprint status
+
+*Quick Flow:*
+- @bmad/bmm/workflows/quick-dev - quick dev
+- @bmad/bmm/workflows/quick-spec - quick spec (NEW in Beta)
+
+*Other:*
+- @bmad/bmm/workflows/document-project - document project
+- @bmad/bmm/workflows/generate-project-context - generate project context
+- @bmad/bmm/workflows/qa-automate - QA automate (NEW in Beta)
 
 
 ## Quick Reference
@@ -96,9 +103,9 @@ BMAD rules have been installed to: `.cursor/rules/bmad/`
 - All BMAD rules are Manual type - reference them explicitly when needed
 - Agents provide persona-based assistance with specific expertise
 - Tasks are reusable workflows for common operations
-- Tools provide specialized functionality
 - Workflows orchestrate multi-step processes
 - Each agent includes an activation block for proper initialization
+- Cursor commands (`.cursor/commands/`) provide quick access via command palette
 
 ## Configuration
 

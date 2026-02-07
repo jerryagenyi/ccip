@@ -74,21 +74,22 @@ BMAD Method follows a 4-phase methodology:
 CCIP uses BMAD Method's specialized agents:
 
 **Development Agents:**
-- **Developer** (`@bmad/bmm/agents/dev`) - Implementation and coding
-- **UX Designer** (`@bmad/bmm/agents/ux-designer`) - User experience design
-- **Tech Writer** (`@bmad/bmm/agents/tech-writer`) - Technical documentation
+- **Developer (Amelia)** (`@bmad/bmm/agents/dev`) - Implementation and coding
+- **UX Designer (Sally)** (`@bmad/bmm/agents/ux-designer`) - User experience design
+- **Tech Writer (Paige)** (`@bmad/bmm/agents/tech-writer`) - Technical documentation
 
-**Architecture Agents:**
-- **Architect** (`@bmad/bmm/agents/architect`) - System architecture
-- **TEA (Test Engineering Agent)** (`@bmad/bmm/agents/tea`) - Testing and quality assurance
+**Architecture & Quality Agents:**
+- **Architect (Winston)** (`@bmad/bmm/agents/architect`) - System architecture
+- **QA Engineer (Quinn)** (`@bmad/bmm/agents/qa`) - Quick test automation (new in Beta)
 
 **Product Agents:**
-- **PM (Product Manager)** (`@bmad/bmm/agents/pm`) - Product planning and requirements
-- **Analyst** (`@bmad/bmm/agents/analyst`) - Business analysis
+- **PM (John)** (`@bmad/bmm/agents/pm`) - Product planning and requirements
+- **Analyst (Mary)** (`@bmad/bmm/agents/analyst`) - Business analysis
 
 **Leadership Agents:**
-- **Scrum Master** (`@bmad/bmm/agents/sm`) - Agile process management
-- **BMad Master** (`@bmad/bmm/agents/bmad-master`) - Overall methodology coordination
+- **Scrum Master (Bob)** (`@bmad/bmm/agents/sm`) - Agile process management
+- **Quick Flow Solo Dev (Barry)** (`@bmad/bmm/agents/quick-flow-solo-dev`) - Lean development
+- **BMad Master** (`@bmad/core/agents/bmad-master`) - Overall methodology coordination
 
 ## Status Tracking
 - `bmm-workflow-status.yaml` - Tracks progress through BMAD Method phases
@@ -99,5 +100,5 @@ CCIP uses BMAD Method's specialized agents:
 - **Official Repository**: [github.com/bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)
 - **Documentation**: Available in `.cursor/rules/bmad/` directory
 - **Workflows**: 50+ workflows covering all development scenarios
-- **Version**: Using BMAD Method v6 (alpha) with scale-adaptive intelligence
+- **Version**: Using BMAD Method v6 (6.0.0-Beta.7) with scale-adaptive intelligence
 
